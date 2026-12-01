@@ -14,7 +14,7 @@ mypy==2.3.1
 pylint
 bandit==1.9.4
 pydocstringformatter==1.0.0
-tox==4.58.0
+tox==4.67.17
 codespell==2.4.3
 
 # project dependencies
@@ -24,6 +24,6 @@ boto3>=1.43.121
 botocore>=1.43.122
 python-dotenv==1.2.4
 pydantic==2.14.2
-pydantic-settings==2.16.2
+pydantic-settings==2.16.3
 python-hcl2==8.1.4
 requests==2.34.2
