@@ -213,7 +213,7 @@
     "lodash.uniqby": "^4.7.0",
     "lru-cache": "^11.0.0",
     "marked": "^18.0.3",
-    "marked-terminal": "^7.0.0",
+    "marked-terminal": "^8.0.1",
     "meow": "^14.0.0",
     "merge-stream": "^2.0.0",
     "merge2": "^1.4.1",
