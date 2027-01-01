@@ -7,7 +7,7 @@
 #             named `venv`. Terraform modules will look for and include these
 #             requirements in the zip package for this layer.
 # -----------------------------------------------------------------------------
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 pydantic==2.14.4
 pydantic-settings==2.16.3
 python-hcl2==8.2.0
