@@ -124,7 +124,7 @@
     "get-intrinsic": "^1.2.2",
     "get-stream": "^9.0.1",
     "get-symbol-description": "^1.0.0",
-    "git-log-parser": "^1.2.0",
+    "git-log-parser": "^2.0.0",
     "glob": "^15.0.19",
     "glob-parent": "^7.0.0",
     "globals": "^17.3.0",
