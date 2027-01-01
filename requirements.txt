@@ -21,7 +21,7 @@ codespell==2.4.3
 # ------------
 setuptools
 boto3>=1.45.9
-botocore>=1.43.122
+botocore>=1.45.9
 python-dotenv==1.2.5
 pydantic==2.14.4
 pydantic-settings==2.16.3
