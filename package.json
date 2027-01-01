@@ -282,7 +282,7 @@
     "safe-regex-test": "^1.0.0",
     "semver": "^7.5.4",
     "semver-diff": "^5.0.0",
-    "semver-regex": "^4.0.5",
+    "semver-regex": "^5.0.0",
     "set-function-length": "^1.1.1",
     "set-function-name": "^2.0.1",
     "shebang-command": "^2.0.0",
